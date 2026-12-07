@@ -1,12 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
-<loc>http://localhost:4000/intro/linux/nas/self-hosting/open-source/gaming/2025/04/22/hello-world/</loc>
+<loc>http://localhost:4000/intro/linux/nas/self-hosting/open-source/gaming/homelab/2025/04/22/hello-world/</loc>
 <lastmod>2025-04-22T00:00:00-07:00</lastmod>
 </url>
 <url>
-<loc>http://localhost:4000/linux/nas/self-hosting/server/2025/04/23/hello-hdd/</loc>
+<loc>http://localhost:4000/linux/nas/self-hosting/server/homelab/2025/04/23/hello-hdd/</loc>
 <lastmod>2025-04-23T00:00:00-07:00</lastmod>
+</url>
+<url>
+<loc>http://localhost:4000/gaming/linux/open-source/2025/04/30/kcd2/</loc>
+<lastmod>2025-04-30T00:00:00-07:00</lastmod>
+</url>
+<url>
+<loc>http://localhost:4000/linux/server/2026/12/06/hello-again/</loc>
+<lastmod>2026-12-06T00:00:00-08:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/about</loc>
