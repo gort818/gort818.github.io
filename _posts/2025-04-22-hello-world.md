@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Hello World
-categories: [intro, linux, nas, self-hosting, open-source, gaming]
+categories: [intro, linux, nas, self-hosting, open-source, gaming, homelab]
 ---
 
 #  Hello, World!
@@ -14,7 +14,7 @@ This space will serve as a journal for my various projects and life journey, wit
 
 ---
 
-## 🛠️ Current Projects
+##  Current Projects
 
 Right now, I'm in the middle of building my own **NAS** for backups and other self-hosted services. I'll be documenting everything along the way—like setting up:
 
@@ -29,7 +29,7 @@ At the monent I am using Arch on my desktop, and mix of Fedora and Ubuntu on my 
 
 ---
 
-## 💻 Contributing to Open Source
+## Contributing to Open Source
 
 One of the projects I'm currently contributing to is [**MangoHud**](https://github.com/flightlessmango/MangoHud) a Vulkan performance overlay for Linux gaming that actually ships on the [Steam Deck](https://store.steampowered.com/steamdeck)&trade;.
 
@@ -37,7 +37,7 @@ Open source contributions have been a bit slow for me this year, but I plan to g
 
 ---
 
-## 🎮 What I'm Playing
+##  What I'm Playing
 
 Lately, **Kingdom Come: Deliverance 2** has been eating up a lot of my free time—and I’m absolutely loving it! Will post more about it as I get farther into it.
 
