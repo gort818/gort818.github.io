@@ -7,6 +7,7 @@ categories: [linux, server]
 ## Hello again!
 
 It has been a long time since I posted anything, and there is a good reason for that.
+I Injured my right hand severely, with make a post about that later.
 
 I never got to finish writing up my server series.
 
